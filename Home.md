@@ -1,2 +1,2 @@
 Welcome to the rememberTheSilk wiki!
-# [Feature List](./feature/list)
+# [Feature List](./MVP FEATURE LIST)
