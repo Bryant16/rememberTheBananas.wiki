@@ -13,10 +13,9 @@
 * sort tasks
 * create a new list
 * edit/delete list
-# 3. List Summary(time, num tasks, num completed)
 * display inside of the list with num of tasks vs completed task
 * estimated time to complete all tasks in list
-# 4. Search
+# 3. Search
 * be able to match all the task in the database for a user based on key words
 * display those tasks and information about each
 # Bonus Tasks/ Nice to Have
