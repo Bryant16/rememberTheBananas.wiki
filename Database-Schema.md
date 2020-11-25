@@ -7,6 +7,16 @@
 |`hashedPassword` | string| not null|
 |`createdAt`| datetime| not null |
 |`updateAt`| datetime| not null|
+* ` Users.associate = function(models) {
+    const columnMapping = {
+      foreignKey: 'userId',
+      through: 'Lists',
+      otherKey: 'tasksId',
+    };
+    User.belongsToMany(models.Task, columnMapping);
+  };
+  return Person;
+};`
 ### Lists
 |column name| data type | details|
 -------|----------|--------
@@ -23,4 +33,11 @@
 |`name`| string| not null|
 |`completed` | boolean| not null|
 |`listsId` | integer| not null, foreign key|
-|`duration`| integer | 
+|`duration`| integer |
+
+### JoinedListsAndTasks
+|column name| data type | details|
+-------|----------|--------
+|`id` | integer | not null|
+|`listId`| integer | not null, foreign key|
+|`taskId`| integer| not null, foreign key|
