@@ -15,9 +15,12 @@
 |`name`| string | not null, unique|
 |`taskId`| string| not null, foreign key|
 |`userId` | string| not null, foreign key|
+|`createdAt`| datetime| not null |
+|`updateAt`| datetime| not null|
 
 *  `taskId` references `Tasks`
 *  `userId` references `Users`
+
 ### Tasks
 |column name| data type | details|
 -------|----------|--------
@@ -27,6 +30,8 @@
 |`completed` | boolean| not null|
 |`listId` | integer| not null, foreign key|
 |`duration`| integer |
+|`createdAt`| datetime| not null |
+|`updateAt`| datetime| not null|
 
 * `listId` references `Lists`
 
