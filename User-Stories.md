@@ -47,7 +47,6 @@
 ## Acceptance Criteria
 1. Given that I just logged in and I am at `/app` route
   * Then I will see a blue search bar at the top of the page.
-  * 
 2. After clicking on the search bar
   * The search bar will highlight to white
   * The user will be able to input keywords in order to search matching tasks
