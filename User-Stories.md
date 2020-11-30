@@ -42,6 +42,22 @@
 7. Given that I have marked a task as completed and now want to mark it as incomplete
   * Then I can click on the `Completed` tab
   * Then I will be redirected to `/app/#all/completed` and click the `Uncomplete` arrow in the nav bar
+# User Story 3: Search 
+### As a logged in user, based on given keywords display all tasks either matching or excluding the provided keywords from the user.
+## Acceptance Criteria
+1. Given that I just logged in and I am at `/app` route
+  * Then I will see a blue search bar at the top of the page.
+  * 
+2. After clicking on the search bar
+  * The search bar will highlight to white
+  * The user will be able to input keywords in order to search matching tasks
+3. When I click the drop down menu on the right of the search bar
+  * A white popup window will appear with two input fields: `has words` and `does not have`. If not specified `has words` is the default search.
+  * Then, a blue magnifying glass button will initiate the search
+4. If keywords matching an existing task/s 
+  * Tasks will appear on the screen for the `/app/#search/(keyword)` route
+5. If keywords do not match any existing task
+  * Placeholder will appear saying results were not found
 
 
 
