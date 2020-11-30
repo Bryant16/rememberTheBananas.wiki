@@ -37,22 +37,22 @@
   * When the homepage at the `/app` route
   * Then I will still be logged in
 
-### User Story 2: Creating, editing, and deleting Tasks
+# User Story 2: Creating, editing, and deleting Tasks
 
 ## As a logged-in user, I want to see all of my current tasks as well as create new tasks through a text input field
-
-# How will the tasks be displayed when I first login?
-# When I try to add a task, where do I do that? What button do I press?
-# Where does the task go when I click add task?
-# What does the layout of the page look like?
-# What predefined options are there for sorting tasks?
-# How do I mark a task as completed?
-# What happens to the task when I mark it completed?
-# Can I select an individual or group of tasks to edit?
-# How do I add a task(s) to a list?
-# What happens when I select an individual task? 
-# How do I delete a task?
-# Will there be a way to prioritize tasks? 
+### Questions
+* How will the tasks be displayed when I first login?
+* When I try to add a task, where do I do that? What button do I press?
+* Where does the task go when I click add task?
+* What does the layout of the page look like?
+* What predefined options are there for sorting tasks?
+* How do I mark a task as completed?
+* What happens to the task when I mark it completed?
+* Can I select an individual or group of tasks to edit?
+* How do I add a task(s) to a list?
+* What happens when I select an individual task? 
+* How do I delete a task?
+* Will there be a way to prioritize tasks? 
 
 ## Acceptance criteria
 1. Given that I have just logged into the app and am on the `/app` route
