@@ -1,26 +1,6 @@
-### User Story 1: Signup / Login
-
-## As an unauthorized user, I want to be able to login to the website via a form, so that I can access my personal tasks. 
-
-# Questions
-
-* Will the user enter a username or an email address to login?
-     * User will login via email and password
-* What routes should we use for login?
-     * User will login via /login route
-* Where should the user be redirected after login?
-     * User will be redirected to their /app homepage
-* Will we allow OAuth authentication via a third party?
-  * TBD
-* What happens if the user doesn't exist yet?
-  * Display the message Invalid Login :( please try again. Redirect to /create-user created account form
-* What happens if the user enters the wrong password?
-  * Picture of Upset monkey, Display the message Invalid Login :( please try again.
-* Should this story include allowing a user to reset their password?
-  * TBD
-* Should logging in use session-based or use token-based authentication?
-  * (TBD)We will use token-based auth for now 
-# Acceptance Criteria
+# User Story 1: Signup / Login
+### As an unauthorized user, I want to be able to login to the website via a form, so that I can access my personal tasks. 
+## Acceptance Criteria
 1.  Given that I'm a logged-out user and 
   * When I'm on the `/login` route
   * Then there will be a login form with an email and password field and a "Login" button to submit
@@ -38,22 +18,7 @@
   * Then I will still be logged in
 
 # User Story 2: Creating, editing, and deleting Tasks
-
-## As a logged-in user, I want to see all of my current tasks as well as create new tasks through a text input field
-### Questions
-* How will the tasks be displayed when I first login?
-* When I try to add a task, where do I do that? What button do I press?
-* Where does the task go when I click add task?
-* What does the layout of the page look like?
-* What predefined options are there for sorting tasks?
-* How do I mark a task as completed?
-* What happens to the task when I mark it completed?
-* Can I select an individual or group of tasks to edit?
-* How do I add a task(s) to a list?
-* What happens when I select an individual task? 
-* How do I delete a task?
-* Will there be a way to prioritize tasks? 
-
+### As a logged-in user, I want to see all of my current tasks as well as create new tasks through a text input field
 ## Acceptance criteria
 1. Given that I have just logged into the app and am on the `/app` route
   * Then I will see a list of all my incomplete tasks on the right and a sidebar on the left
