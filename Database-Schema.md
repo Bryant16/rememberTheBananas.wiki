@@ -13,9 +13,10 @@
 -------|----------|--------
 |`id` | integer serial | not null, primary key|
 |`name`| string | not null, unique|
-|`tasksId`| string| not null, foreign key|
+|`taskId`| string| not null, foreign key|
 |`userId` | string| not null, foreign key|
-
+* `taskId` references `Tasks`
+* `userId` references `Users`
 ### Tasks
 |column name| data type | details|
 -------|----------|--------
@@ -23,12 +24,14 @@
 |`dueDate`| date | not null|
 |`name`| string| not null|
 |`completed` | boolean| not null|
-|`listsId` | integer| not null, foreign key|
+|`listId` | integer| not null, foreign key|
 |`duration`| integer |
-
+*`listId` references `Lists`
 ### JoinedListsAndTasks
 |column name| data type | details|
 -------|----------|--------
 |`id` | integer | not null|
 |`listId`| integer | not null, foreign key|
 |`taskId`| integer| not null, foreign key|
+* `listId` references `Lists`
+* `taskId` references `Tasks`
