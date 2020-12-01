@@ -8,6 +8,7 @@
 |`createdAt`| datetime| not null |
 |`updatedAt`| datetime| not null|
 
+*  `Users` hasMany `lists`
 ### Lists
 |column name| data type | details|
 -------|----------|--------
@@ -19,6 +20,7 @@
 
 *  `taskId` references `Tasks`
 *  `userId` references `Users`
+*  `lists` belongsToMany `users`
 
 ### Tasks
 |column name| data type | details|
@@ -33,7 +35,8 @@
 |`createdAt`| datetime| not null |
 |`updatedAt`| datetime| not null|
 
-* `listId` references `Lists`
+*  `listId` references `Lists`
+*  `Tasks` belongsToMany
 
 ### JoinedListsAndTasks
 |column name| data type | details|
