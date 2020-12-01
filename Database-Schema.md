@@ -9,6 +9,7 @@
 |`updatedAt`| datetime| not null|
 
 *  `Users` hasMany `lists`
+*  add salt??
 ### Lists
 |column name| data type | details|
 -------|----------|--------
