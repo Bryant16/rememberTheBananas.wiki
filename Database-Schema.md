@@ -10,13 +10,13 @@
 |`updatedAt`| datetime| not null|
 
 *  `Users` hasMany `Lists`
-*  add salt??
+
 ### Lists
 |column name| data type | details|
 -------|----------|--------
 |`id` | integer serial | not null, primary key|
 |`name`| string | not null, unique|
-|`userId` | string| not null, foreign key|
+|`userId` | integer | not null, foreign key|
 |`createdAt`| datetime| not null |
 |`updatedAt`| datetime| not null|
 
