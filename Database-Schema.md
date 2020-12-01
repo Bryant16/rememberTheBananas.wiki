@@ -32,6 +32,7 @@
 |`duration`| integer |
 |`reoccuring`| boolean |
 |`interval`| enum |
+|`softDelete`| boolean |
 |`createdAt`| datetime| not null |
 |`updatedAt`| datetime| not null|
 
