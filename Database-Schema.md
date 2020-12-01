@@ -5,6 +5,7 @@
 |`username`| string | not null, unique|
 |`email`| string| not null, unique|
 |`hashedPassword` | string| not null|
+|`salt` | string| not null|
 |`createdAt`| datetime| not null |
 |`updatedAt`| datetime| not null|
 
