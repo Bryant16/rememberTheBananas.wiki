@@ -21,7 +21,7 @@
 
 *  `taskId` references `Tasks`
 *  `userId` references `Users`
-*  `Lists` belongsToMany `Users`
+*  `Lists` belongsToMany `Tasks`
 
 ### Tasks
 |column name| data type | details|
@@ -38,7 +38,7 @@
 |`updatedAt`| datetime| not null|
 
 *  `listId` references `Lists`
-*  `Tasks` belongsToMany
+*  `Tasks` belongsToMany 'Lists`
 
 ### JoinedListsAndTasks
 |column name| data type | details|
