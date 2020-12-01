@@ -20,7 +20,7 @@
 
 *  `taskId` references `Tasks`
 *  `userId` references `Users`
-*  `lists` belongsToMany `users`
+*  `Lists` belongsToMany `Users`
 
 ### Tasks
 |column name| data type | details|
