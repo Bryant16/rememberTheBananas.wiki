@@ -29,7 +29,7 @@
 |`completed` | boolean| not null|
 |`duration`| integer |
 |`reoccuring`| boolean |
-|`interval`| integer |
+|`interval`| enum |
 |`createdAt`| datetime| not null |
 |`updatedAt`| datetime| not null|
 
