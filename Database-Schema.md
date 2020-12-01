@@ -28,6 +28,7 @@
 |`name`| string| not null|
 |`completed` | boolean| not null|
 |`duration`| integer |
+|`reoccuring`| boolean |
 |`createdAt`| datetime| not null |
 |`updatedAt`| datetime| not null|
 
