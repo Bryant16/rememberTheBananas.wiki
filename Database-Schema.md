@@ -8,7 +8,7 @@
 |`createdAt`| datetime| not null |
 |`updatedAt`| datetime| not null|
 
-*  `Users` hasMany `lists`
+*  `Users` hasMany `Lists`
 *  add salt??
 ### Lists
 |column name| data type | details|
