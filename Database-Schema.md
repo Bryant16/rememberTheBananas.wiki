@@ -6,17 +6,16 @@
 |`email`| string| not null, unique|
 |`hashedPassword` | string| not null|
 |`createdAt`| datetime| not null |
-|`updateAt`| datetime| not null|
+|`updatedAt`| datetime| not null|
 
 ### Lists
 |column name| data type | details|
 -------|----------|--------
 |`id` | integer serial | not null, primary key|
 |`name`| string | not null, unique|
-|`taskId`| string| not null, foreign key|
 |`userId` | string| not null, foreign key|
 |`createdAt`| datetime| not null |
-|`updateAt`| datetime| not null|
+|`updatedAt`| datetime| not null|
 
 *  `taskId` references `Tasks`
 *  `userId` references `Users`
@@ -28,17 +27,16 @@
 |`dueDate`| date | not null|
 |`name`| string| not null|
 |`completed` | boolean| not null|
-|`listId` | integer| not null, foreign key|
 |`duration`| integer |
 |`createdAt`| datetime| not null |
-|`updateAt`| datetime| not null|
+|`updatedAt`| datetime| not null|
 
 * `listId` references `Lists`
 
 ### JoinedListsAndTasks
 |column name| data type | details|
 -------|----------|--------
-|`id` | integer | not null|
+|`name` | integer | not null|
 |`listId`| integer | not null, foreign key|
 |`taskId`| integer| not null, foreign key|
 
